@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+duckdb
+pandas
+chromadb
+sentence-transformers
+pypdf
+openpyxl
+requests
