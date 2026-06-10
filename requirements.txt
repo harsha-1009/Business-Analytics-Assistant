@@ -1,0 +1,10 @@
+streamlit
+pandas
+duckdb
+matplotlib
+requests
+chromadb
+sentence-transformers
+torch
+pypdf
+openpyxl
